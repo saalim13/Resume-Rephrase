@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Resume Rephraser",
+  "description": "An AI-powered local application that rephrases your resume based on a Job Description (JD) and Job Profile, preserving the layout and standard formatting structure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
